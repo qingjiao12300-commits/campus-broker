@@ -1,0 +1,13 @@
+# Ignore personal workspace files
+AGENTS.md
+BOOTSTRAP.md
+IDENTITY.md
+MEMORY.md
+SOUL.md
+TOOLS.md
+USER.md
+HEARTBEAT.md
+_openclaw/
+.openclaw/
+memory/
+_tmp_*

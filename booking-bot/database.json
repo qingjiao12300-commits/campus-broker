@@ -1,0 +1,136 @@
+{
+  "supply": [
+    {
+      "id": "sub_001",
+      "name": "李四",
+      "available_time": "明天早八",
+      "accepts_check_in": true,
+      "gender": "男",
+      "status": "booked"
+    },
+    {
+      "id": "sub_002",
+      "name": "王五",
+      "available_time": "明天早八",
+      "accepts_check_in": true,
+      "gender": "女",
+      "status": "booked"
+    },
+    {
+      "id": "sub_003",
+      "name": "赵六",
+      "available_time": "明天下午",
+      "accepts_check_in": true,
+      "gender": "男",
+      "status": "available"
+    },
+    {
+      "id": "sub_004",
+      "name": "孙七",
+      "available_time": "明天晚上",
+      "accepts_check_in": false,
+      "gender": "女",
+      "status": "available"
+    },
+    {
+      "id": "sub_005",
+      "name": "周八",
+      "available_time": "明天下午",
+      "accepts_check_in": true,
+      "gender": "不限",
+      "status": "available"
+    },
+    {
+      "id": "sub_006",
+      "name": "吴九",
+      "available_time": "明天晚上",
+      "accepts_check_in": true,
+      "gender": "男",
+      "status": "available"
+    },
+    {
+      "id": "sub_007",
+      "name": "郑十",
+      "available_time": "下周一早八",
+      "accepts_check_in": true,
+      "gender": "女",
+      "status": "available"
+    },
+    {
+      "id": "sub_008",
+      "name": "钱十一",
+      "available_time": "下周三晚上",
+      "accepts_check_in": true,
+      "gender": "男",
+      "status": "available"
+    },
+    {
+      "id": "sub_009",
+      "name": "陈十二",
+      "available_time": "下周五下午",
+      "accepts_check_in": false,
+      "gender": "不限",
+      "status": "available"
+    },
+    {
+      "id": "sub_010",
+      "name": "刘十三",
+      "available_time": "下周日晚八",
+      "accepts_check_in": true,
+      "gender": "女",
+      "status": "available"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD_1774618672629_55f8qz",
+      "substitute_id": "sub_001",
+      "substitute_name": "李四",
+      "buyer_nickname": "小明",
+      "time": "明天早八",
+      "time_type": "早八",
+      "is_same_day": false,
+      "base_price": 40,
+      "urgent_fee": 0,
+      "extra_fees": {
+        "回答问题": 5,
+        "做课堂作业": 0
+      },
+      "price": 45,
+      "status": "settled",
+      "arrived": true,
+      "left": true,
+      "created_at": "2026-03-27T13:37:52.630Z",
+      "arrived_at": "2026-03-27T13:37:57.995Z",
+      "left_at": "2026-03-27T13:38:03.340Z",
+      "settled_at": "2026-03-27T13:38:13.196Z",
+      "platform_fee": 4,
+      "net_income": 41
+    },
+    {
+      "order_id": "ORD_1774619649616_c7zu7m",
+      "substitute_id": "sub_002",
+      "substitute_name": "王五",
+      "buyer_nickname": "同学",
+      "time": "明天早八",
+      "time_type": "早八",
+      "is_same_day": false,
+      "base_price": 40,
+      "urgent_fee": 0,
+      "extra_fees": {
+        "回答问题": 0,
+        "做课堂作业": 0
+      },
+      "price": 40,
+      "status": "settled",
+      "arrived": true,
+      "left": true,
+      "created_at": "2026-03-27T13:54:09.616Z",
+      "arrived_at": "2026-03-27T13:58:17.636Z",
+      "left_at": "2026-03-27T13:58:48.449Z",
+      "settled_at": "2026-03-27T13:59:32.797Z",
+      "platform_fee": 4,
+      "net_income": 36
+    }
+  ]
+}
